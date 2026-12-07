@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "title": "Complete Python assignment",
+        "category": "Study",
+        "priority": "High",
+        "due_date": "2026-12-08",
+        "status": "Completed",
+        "created_date": "2026-12-01",
+        "completed_date": "2026-12-03"
+    },
+    {
+        "id": 2,
+        "title": "Prepare capstone project",
+        "category": "Study",
+        "priority": "High",
+        "due_date": "2026-12-12",
+        "status": "Pending",
+        "created_date": "2026-12-02"
+    },
+    {
+        "id": 3,
+        "title": "Update GitHub README",
+        "category": "Personal",
+        "priority": "Medium",
+        "due_date": "2026-12-06",
+        "status": "Completed",
+        "created_date": "2026-12-02",
+        "completed_date": "2026-12-03"
+    },
+    {
+        "id": 4,
+        "title": "Practice File Handling",
+        "category": "Study",
+        "priority": "Low",
+        "due_date": "2026-12-10",
+        "status": "Completed",
+        "created_date": "2026-12-03",
+        "completed_date": "2026-12-07"
+    }
+]

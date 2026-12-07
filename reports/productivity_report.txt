@@ -1,0 +1,17 @@
+TASKFLOW - PRODUCTIVITY REPORT
+==============================
+Total tasks: 4
+Completed: 3
+Pending: 1
+Completion rate: 75.0%
+
+By category:
+category
+Study       3
+Personal    1
+
+By priority:
+priority
+High      2
+Medium    1
+Low       1
