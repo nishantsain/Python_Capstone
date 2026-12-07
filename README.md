@@ -1,216 +1,270 @@
-# TaskFlow – Python Task & Productivity Tracker
+# 🚀 TaskFlow – Python Task & Productivity Tracker
 
-A Python-based task management and productivity tracking application that helps users organize tasks, manage priorities, track deadlines, and analyze productivity through data summaries and visualizations.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Welcome+to+TaskFlow!;Manage+Tasks+Smarter+%F0%9F%93%8C;Track+Your+Productivity+%F0%9F%93%8A;Built+with+Python+%F0%9F%90%8D](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=2F81F7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+TaskFlow!;Manage+Tasks+Smarter+%F0%9F%93%8C;Track+Your+Productivity+%F0%9F%93%8A;Built+with+Python+%F0%9F%90%8D)" alt="Typing SVG" />
+\</p>
 
-<p align="center">
-  <b>Built with Python • JSON • Pandas • Matplotlib</b>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge)" alt="Matplotlib"/>
+&#x20; \<img src="[https://img.shields.io/badge/JSON-Storage-black?style=for-the-badge&logo=json&logoColor=white](https://img.shields.io/badge/JSON-Storage-black?style=for-the-badge\&logo=json\&logoColor=white)" alt="JSON"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Project-Academic%20Capstone-blueviolet?style=flat-square](https://img.shields.io/badge/Project-Academic%20Capstone-blueviolet?style=flat-square)" alt="Project Type"/>
+&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=flat-square](https://img.shields.io/badge/Status-Completed-success?style=flat-square)" alt="Status"/>
+&#x20; \<img src="[https://img.shields.io/badge/Interface-CLI-orange?style=flat-square](https://img.shields.io/badge/Interface-CLI-orange?style=flat-square)" alt="Interface"/>
+\</p>
+
 ---
 
-## Overview
+## 💡 About The Project
 
-**TaskFlow** is a command-line task management application developed using Python. It provides a structured way to create, organize, update, search, and track tasks while maintaining persistent records through JSON file storage.
+**TaskFlow** is a Python-based task management and productivity tracking application designed to help users organize daily activities, manage priorities, monitor deadlines, and understand their productivity.
 
-The application also includes a productivity analysis module powered by Pandas and Matplotlib, allowing users to understand their task completion progress through statistical summaries and graphical reports.
+It combines Python programming, JSON file handling, Pandas data analysis, and Matplotlib visualization into one integrated application.
 
-## Features
+🎯 **The goal:** Make task management simple, structured, and measurable.
 
-- **Add Tasks:** Create tasks with titles, categories, priorities, and due dates.
-- **View Tasks:** Display all saved tasks with their details and current status.
-- **Update Tasks:** Modify existing task information.
-- **Delete Tasks:** Remove tasks with confirmation.
-- **Task Completion:** Mark tasks as completed and record completion dates.
-- **Search Tasks:** Find tasks by title or category.
-- **Priority Management:** Organize tasks into High, Medium, and Low priority levels.
-- **JSON Storage:** Save task records locally for persistent data management.
-- **Productivity Analysis:** Calculate total tasks, completed tasks, pending tasks, and completion percentage.
-- **Data Visualization:** Generate charts comparing completed and pending tasks.
-- **Report Generation:** Automatically generate a productivity summary in TXT format.
+---
 
-## Technologies Used
+## ✨ Key Features
 
-| Technology | Purpose                                  |
-| ---------- | ---------------------------------------- |
-| Python     | Core application development             |
-| JSON       | Task data storage                        |
-| Pandas     | Productivity analysis and data summaries |
-| Matplotlib | Productivity chart generation            |
-| datetime   | Date validation and tracking             |
-| os         | File and directory management            |
+| Feature                  | Description                                              |
+| :----------------------- | :------------------------------------------------------- |
+| ➕ Add Tasks              | Create tasks with title, category, priority and due date |
+| 📋 View Tasks            | Display all saved tasks and their details                |
+| ✏️ Update Tasks          | Modify existing task information                         |
+| 🗑️ Delete Tasks         | Remove tasks with confirmation                           |
+| ✅ Complete Tasks         | Mark tasks as completed and record completion dates      |
+| 🔍 Search Tasks          | Find tasks using title or category                       |
+| 🎯 Priority Management   | Organize tasks into High, Medium and Low                 |
+| 💾 JSON Storage          | Persist task records locally                             |
+| 📊 Productivity Analysis | Calculate task statistics and completion rates           |
+| 📈 Data Visualization    | Generate task completion charts                          |
+| 📄 Report Generation     | Automatically save productivity reports                  |
 
-## Project Structure
+---
 
-```text
-Python_Capstone/
-│
-├── main.py
-│
-├── tasks.json
-│
-├── reports/
-│   ├── productivity_report.txt
-│   └── productivity_chart.png
-│
-└── screenshots/
-```
+## 🛠️ Tech Stack
 
-## Installation and Setup
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,git,github,vscode](https://skillicons.dev/icons?i=python,git,github,vscode)" alt="Technology icons"/> \</p>
 
-### 1. Clone the Repository
+| Technology    | Purpose                                 |
+| :------------ | :-------------------------------------- |
+| 🐍 Python     | Core application development            |
+| 📦 JSON       | Persistent task storage                 |
+| 🐼 Pandas     | Data analysis and statistical summaries |
+| 📊 Matplotlib | Productivity visualization              |
+| 📅 datetime   | Date validation and tracking            |
+| 📁 os         | File and directory management           |
+
+---
+
+## ⚙️ Getting Started
+
+Follow these steps to run TaskFlow locally.
+
+### 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/nishantsain/Python_Capstone.git
 ```
 
-### 2. Navigate to the Project Directory
+### 2️⃣ Open the Project Directory
 
 ```bash
 cd Python_Capstone
 ```
 
-### 3. Install Required Libraries
+### 3️⃣ Install Dependencies
 
 ```bash
 pip install pandas matplotlib
 ```
 
-### 4. Run the Application
+### 4️⃣ Run the Application
 
 ```bash
 python main.py
 ```
 
-## Application Menu
+🎉 That's it! Your TaskFlow application is ready.
 
-After running the application, the following menu is displayed:
+---
+
+## 🖥️ Application Interface
+
+The application provides a simple interactive terminal menu.
 
 ```text
-======== TASKFLOW ========
+╔══════════════════════════════════╗
+║          🚀 TASKFLOW             ║
+╠══════════════════════════════════╣
+║                                  ║
+║  1. ➕ Add Task                  ║
+║  2. 📋 View All Tasks            ║
+║  3. ✏️ Update Task               ║
+║  4. 🗑️ Delete Task               ║
+║  5. ✅ Mark Task Completed       ║
+║  6. 🔍 Search Task               ║
+║  7. 📊 Productivity Analysis     ║
+║  8. 🚪 Exit                      ║
+║                                  ║
+╚══════════════════════════════════╝
 
-1. Add task
-2. View all tasks
-3. Update task
-4. Delete task
-5. Mark task as completed
-6. Search task
-7. Productivity analysis
-8. Exit
-
-==========================
 Your choice (1-8):
 ```
 
-Select an option between 1 and 8 to perform the desired operation.
+---
 
-## Productivity Analysis
+## 📊 Productivity Analytics
 
-TaskFlow uses Pandas to analyze task records and calculate:
+TaskFlow uses **Pandas** to analyze task records and generate meaningful productivity statistics.
 
-- Total number of tasks
-- Completed tasks
-- Pending tasks
-- Overall completion rate
-- Category-wise task distribution
-- Priority-wise task distribution
+### 📈 Sample Analysis
 
-### Sample Analysis Output
+The following results are from a captured application execution.
 
-The following values represent one captured execution of the application:
+| Productivity Metric | Result |
+| :------------------ | -----: |
+| 📌 Total Tasks      |      4 |
+| ✅ Completed Tasks   |      3 |
+| ⏳ Pending Tasks     |      1 |
+| 📊 Completion Rate  |  75.0% |
 
-| Metric          | Result |
-| --------------- | -----: |
-| Total Tasks     |      4 |
-| Completed Tasks |      3 |
-| Pending Tasks   |      1 |
-| Completion Rate |  75.0% |
+### 📉 Task Completion Visualization
 
-### Productivity Visualization
+The application uses Matplotlib to create a bar chart comparing completed and pending tasks.
 
-Matplotlib generates a bar chart titled **Task Completion Status**, comparing the number of completed and pending tasks.
-
-Generated files:
+**Generated Reports:**
 
 ```text
 reports/
+│
 ├── productivity_report.txt
 └── productivity_chart.png
 ```
 
-These files are generated when the user selects the Productivity Analysis option.
+---
 
-## Data Storage
+## 💾 Data Storage
 
-TaskFlow stores records in `tasks.json` using a structured JSON format.
+TaskFlow uses JSON to store task records locally.
 
-Each task contains fields such as:
+### Example Task Record
 
 ```json
 {
-    "id": 1,
-    "title": "Complete Python Assignment",
-    "category": "Study",
-    "priority": "High",
-    "due_date": "2026-12-08",
-    "status": "Pending",
-    "created_date": "2026-12-01"
+  "id": 1,
+  "title": "Complete Python Assignment",
+  "category": "Study",
+  "priority": "High",
+  "due_date": "2026-12-08",
+  "status": "Pending",
+  "created_date": "2026-12-01"
 }
 ```
 
-The application loads existing records when it starts and saves changes to the JSON file.
+The application loads saved records when it starts and updates the JSON file when task operations modify the data.
 
-## Input Validation and Error Handling
+---
 
-The application includes validation for:
+## 📂 Project Structure
 
-- Empty task titles
-- Invalid priority selections
-- Incorrect date formats
-- Invalid task IDs
-- Missing task records
-- JSON reading and writing errors
-- Invalid menu selections
+```text
+Python_Capstone/
+│
+├── 📄 main.py
+├── 💾 tasks.json
+│
+├── 📁 reports/
+│   ├── 📊 productivity_chart.png
+│   └── 📄 productivity_report.txt
+│
+└── 📁 screenshots/
+    └── Application evidence
+```
 
-These checks help maintain reliable task operations and protect existing records from common input errors.
+---
 
-## Learning Outcomes
+## 🛡️ Input Validation & Exception Handling
 
-This project demonstrates practical implementation of:
+TaskFlow includes validation and error handling for common situations:
+
+- ❌ Empty task titles
+- ⚠️ Invalid priority selections
+- 📅 Incorrect date formats
+- 🔍 Invalid task IDs
+- 📁 Missing or unreadable JSON files
+- 🚫 Invalid menu selections
+
+These checks help maintain data consistency and provide a more reliable application experience.
+
+---
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience with:
 
 - Python functions and modular programming
-- Lists and dictionaries
-- File handling and JSON serialization
+- Lists, dictionaries and data structures
+- JSON file handling and data persistence
 - Exception handling and input validation
 - Date and time operations
 - Pandas DataFrame operations
 - Data analysis and visualization
-- Persistent local data management
-
-## Future Improvements
-
-Potential enhancements include:
-
-- Graphical user interface
-- Overdue task detection
-- Daily and monthly productivity trends
-- CSV and PDF report exports
-- Automated unit testing
-- Task reminders and notifications
-
-## Author
-
-**Nishant**
-
-B.Tech – Computer Science and Engineering (AI/ML)
-K.R. Mangalam University
-
-**Roll Number:** 2601730067
-
-## GitHub Repository
-
-[Python_Capstone – TaskFlow](https://github.com/nishantsain/Python_Capstone)
+- Building a complete command-line application
 
 ---
 
-## License
+## 🔮 Future Enhancements
 
-This project is developed as an academic Python programming capstone project.
+Some ideas for future versions:
+
+- 🖥️ Graphical user interface
+- ⏰ Task reminders and notifications
+- 📅 Weekly and monthly productivity reports
+- 🚨 Overdue task detection
+- 📤 CSV and PDF report exports
+- 🧪 Automated unit testing
+- ☁️ Cloud-based task synchronization
+
+---
+
+## 👨‍💻 About the Developer
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Developer-Nishant-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Developer-Nishant-blue?style=for-the-badge\&logo=github)" alt="Developer"/>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Nishant\</b>\<br/>
+&#x20; B.Tech Computer Science & Engineering (AI/ML)\<br/>
+&#x20; K.R. Mangalam University
+\</p>
+
+\<p align="center">
+&#x20; 🎓 Roll Number: 2601730067
+\</p>
+
+---
+
+## 📌 Project Repository
+
+\<p align="center">   \<a href="[https://github.com/nishantsain/Python_Capstone](https://github.com/nishantsain/Python_Capstone)">     \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/VIEW%20PROJECT-GitHub-black?style=for-the-badge\&logo=github)" alt="View GitHub Repository"/>   \</a> \</p>
+
+\<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
+
+---
+
+## 📜 License
+
+Developed as an academic Python Programming Capstone Project.
+
+\<p align="center">
+&#x20; \<b>✨ Learn • Build • Analyze • Improve ✨\</b>
+&#x20; \<br/>
+&#x20; Made with ❤️ and Python 🐍
+\</p>
