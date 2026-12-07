@@ -2,8 +2,9 @@
 
 A Python-based task management and productivity tracking application that helps users organize tasks, manage priorities, track deadlines, and analyze productivity through data summaries and visualizations.
 
-\<p align="center">   \<b>Built with Python • JSON • Pandas • Matplotlib\</b> \</p>
-
+<p align="center">
+  <b>Built with Python • JSON • Pandas • Matplotlib</b>
+</p>
 ---
 
 ## Overview
